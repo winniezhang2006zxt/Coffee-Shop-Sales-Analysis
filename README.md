@@ -112,6 +112,11 @@ The dataset contains sales transactions but does not include operating costs, pr
 
 The analysis covers only six months of data, which limits the ability to evaluate annual seasonality and long-term sales trends.
 
+
+## AI Acknowledgment
+
+ChatGPT was used as a supporting tool for SQL learning, query refinement, debugging, and documentation. The SQL queries were executed and reviewed, and the Tableau dashboard was developed by the project author.
+
 ## Conclusion
 
 This project demonstrates how SQL and Tableau can be used together to transform raw transactional data into meaningful business insights and practical recommendations.
